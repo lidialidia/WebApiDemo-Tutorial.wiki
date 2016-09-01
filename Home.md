@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the the Rest API developed for the _Implementing a Web API using ASP.NET Web Api 2_ article.
+Welcome to the Rest API developed for the _Implementing a Web API using ASP.NET Web Api 2_ article.
 
 ## REST API ##
 
